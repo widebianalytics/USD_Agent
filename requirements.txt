@@ -1,0 +1,18 @@
+# === Azure AI Foundry SDK ===
+azure-ai-projects>=1.0.0
+azure-ai-agents>=1.0.0
+azure-identity>=1.17.0
+
+# === Interface ===
+streamlit>=1.38.0
+
+# === HTTP & Dados ===
+httpx>=0.27.0
+pandas>=2.2.0
+
+# === Visualização ===
+plotly>=5.22.0
+
+# === Utilitários ===
+python-dotenv>=1.0.0
+python-dateutil>=2.9.0
